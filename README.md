@@ -18,11 +18,11 @@ APK'ni o'rnatishda telefon "noma'lum manbadan o'rnatish"ga ruxsat so'raydi — b
 ## Nima bor / Features
 
 - 🐉 **Game of Thrones uslubidagi Ajdar boss**: to'rt panjali harakat, yerni yoruvchi magma zarbasi va 3D Dracarys olov purkashi
-- 🦁 **Yovvoyi Alpha Sher va 🐆 Cho'l Qoploni**: 4 xil hujum usuli, bo'kirish to'lqini va 360° charxpalak tirnashi
-- ⚔️ **10 ta noyob 3D qahramon** (Ali, Botir, Laylo, Temur, Sardor, Ziyo, Nurbek, Jasur, Malika, Nodira) va qudratli **Dread Lord** boss
-- 🕌 **Samarqand ruhidagi 5v5 xarita**: minionlar, minoralar, daryo ko'priklari, butazorlar
-- 🤖 Aqlli botlar — yakka o'ynash mumkin, do'kon, missiyalar, reyting va emblemalar
-- 📱 Telefonda silliq ishlash, PWA va 🌍 O'zbek, ingliz, rus tillari
+- 🐸 **Bahaybat Qurbaqa (Lord)**, 🐢 **Toshbaqa**, 🦁 **Yovvoyi Alpha Sher** va 🐆 **Cho'l Qoploni**: noyob 3D hujum animatsiyalari, bo'kirish to'lqini va 360° charxpalak tirnashi
+- ⚔️ **10 ta noyob 3D qahramon** (Ali, Botir, Laylo, Temur, Sardor, Ziyo, Nurbek, Jasur, Malika, Nodira)
+- 🕌 **Yorqin Samarqand-MLBB uslubidagi 5v5 xarita**: minionlar, minoralar, daryo ko'priklari, butazorlar va tumanga chidamli chuqur atmosfera
+- 🤖 Aqlli botlar — yakka o'ynash mumkin, yangilangan 3D lobbi, do'kon, missiyalar, reyting va emblemalar
+- 📱 Telefonda qotishsiz va qizishsiz 60 FPS (barcha shayderlar o'yin boshida tayyorlanadi), PWA va 🌍 O'zbek, ingliz, rus tillari
 
 ![Lobby](lobby.jpg)
 
