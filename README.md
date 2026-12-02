@@ -1,28 +1,28 @@
 # Turon Arena
 
-**O'zbek qahramonlari bilan 3D MOBA o'yini** — brauzerda va Android telefonda.
-*A 3D MOBA with Uzbek heroes — in the browser and on Android.*
+**O'zbek qahramonlari bilan 3D 5v5 MOBA o'yini** — brauzerda va Android telefonda.
+*A 3D 5v5 MOBA with Uzbek heroes — in the browser and on Android.*
 
 ![Turon Arena gameplay](gameplay.jpg)
 
-## O'ynash / Play
+## O'ynash va Yuklab Olish / Play & Download
 
 | | |
 |---|---|
 | 🌐 Brauzerda (kompyuter, telefon, iPhone) | **https://turon-arena.netlify.app** |
-| 🤖 Android ilova (APK) | **[Releases → yuklab olish](https://github.com/Jaxongir2005/turon-arena/releases/latest)** |
+| 🤖 Android ilova (APK — 0.14.1 yangilangan) | **[Releases → TuronArena-0.14.1.apk yuklab olish](https://github.com/Jaxongir2005/turon-arena/releases/latest)** |
 
 APK'ni o'rnatishda telefon "noma'lum manbadan o'rnatish"ga ruxsat so'raydi — bir marta ruxsat bering.
 *When installing the APK, allow "install from unknown sources" once.*
 
 ## Nima bor / Features
 
-- ⚔️ 5v5 jang: minionlar, minoralar, o'rmon jonivorlari, boss maydonlari
-- 🦸 Har bir qahramonning o'z roli va skillari (qotil, mergan, sehrgar, tank, yordamchi)
-- 🤖 Aqlli botlar — yolg'iz o'ynash mumkin
-- 🛒 Do'kon, missiyalar, reyting, emblemalar
-- 📱 Telefonda 60 FPS, PWA (iPhone'da "Bosh ekranga qo'shish")
-- 🌍 O'zbek, ingliz, rus tillari
+- 🐉 **Game of Thrones uslubidagi Ajdar boss**: to'rt panjali harakat, yerni yoruvchi magma zarbasi va 3D Dracarys olov purkashi
+- 🦁 **Yovvoyi Alpha Sher va 🐆 Cho'l Qoploni**: 4 xil hujum usuli, bo'kirish to'lqini va 360° charxpalak tirnashi
+- ⚔️ **10 ta noyob 3D qahramon** (Ali, Botir, Laylo, Temur, Sardor, Ziyo, Nurbek, Jasur, Malika, Nodira) va qudratli **Dread Lord** boss
+- 🕌 **Samarqand ruhidagi 5v5 xarita**: minionlar, minoralar, daryo ko'priklari, butazorlar
+- 🤖 Aqlli botlar — yakka o'ynash mumkin, do'kon, missiyalar, reyting va emblemalar
+- 📱 Telefonda silliq ishlash, PWA va 🌍 O'zbek, ingliz, rus tillari
 
 ![Lobby](lobby.jpg)
 
