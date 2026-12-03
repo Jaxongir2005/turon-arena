@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Turon Arena — Yuklab olish</title>
+  <meta name="description" content="Turon Arena 3D MOBA (5v5 Ipak yo'li) — Android APK, Kompyuter (HTML) va iOS uchun yuklab olish sahifasi." />
+  <style>
+    :root {
+      --bg: #0b0f19;
+      --card: #131a2b;
+      --border: #25314d;
+      --text: #eef2ff;
+      --muted: #9aa7c7;
+      --gold: #f5b942;
+      --accent: #3b82f6;
+      --green: #10b981;
+      --warn-bg: #2b1810;
+      --warn-border: #f59e0b;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: radial-gradient(circle at top, #18233f 0%, var(--bg) 60%);
+      color: var(--text);
+      min-height: 100vh;
+      padding: 20px 16px 40px;
+      display: flex;
+      justify-content: center;
+    }
+    .wrap {
+      width: 100%;
+      max-width: 520px;
+    }
+    .header {
+      text-align: center;
+      margin-bottom: 18px;
+    }
+    .badge {
+      display: inline-block;
+      background: rgba(245, 185, 66, 0.14);
+      color: var(--gold);
+      border: 1px solid rgba(245, 185, 66, 0.35);
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+    h1 {
+      margin: 0 0 6px;
+      font-size: 28px;
+      letter-spacing: 0.4px;
+    }
+    .sub {
+      margin: 0;
+      color: var(--muted);
+      font-size: 14px;
+      line-height: 1.5;
+    }
+    .inapp-alert {
+      display: none;
+      background: var(--warn-bg);
+      border: 1.5px solid var(--warn-border);
+      border-radius: 14px;
+      padding: 15px 16px;
+      margin-bottom: 16px;
+      line-height: 1.5;
+      font-size: 14px;
+    }
+    .inapp-alert.show { display: block; }
+    .inapp-alert strong { color: #fbbf24; display: block; margin-bottom: 6px; font-size: 15px; }
+    .inapp-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 12px;
+    }
+    .btn {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      width: 100%;
+      padding: 15px 16px;
+      border-radius: 14px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      color: var(--text);
+      text-decoration: none;
+      font-weight: 600;
+      margin-bottom: 11px;
+      transition: transform 0.12s ease, border-color 0.15s ease;
+      cursor: pointer;
+    }
+    .btn:active { transform: scale(0.985); }
+    .btn.primary {
+      background: linear-gradient(135deg, #2563eb, #1d4ed8);
+      border-color: #60a5fa;
+    }
+    .btn.tg {
+      background: linear-gradient(135deg, #0284c7, #0369a1);
+      border-color: #38bdf8;
+    }
+    .btn-small {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      padding: 10px 14px;
+      border-radius: 10px;
+      background: #f59e0b;
+      color: #111827;
+      font-weight: 700;
+      font-size: 13px;
+      border: none;
+      text-decoration: none;
+      cursor: pointer;
+    }
+    .btn-small.secondary {
+      background: rgba(255, 255, 255, 0.12);
+      color: var(--text);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+    }
+    .btn-left {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-align: left;
+    }
+    .ico { font-size: 24px; line-height: 1; }
+    .title { font-size: 16px; display: block; }
+    .meta { font-size: 12.5px; color: rgba(238, 242, 255, 0.78); font-weight: 400; display: block; margin-top: 2px; }
+    .arrow { font-size: 18px; opacity: 0.85; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 14px 16px;
+      margin-top: 14px;
+      font-size: 13.5px;
+      color: var(--muted);
+      line-height: 1.6;
+    }
+    .card h2 {
+      margin: 0 0 8px;
+      font-size: 15px;
+      color: var(--text);
+    }
+    .card ul { margin: 0; padding-left: 18px; }
+    .card li { margin-bottom: 4px; }
+    .footer {
+      text-align: center;
+      margin-top: 20px;
+      font-size: 12.5px;
+      color: var(--muted);
+    }
+    .footer a { color: #93c5fd; text-decoration: none; }
+    .copied { color: #34d399; font-size: 12.5px; margin-top: 6px; display: none; }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <div class="header">
+      <div class="badge" id="ver-badge">Turon Arena v0.14.1</div>
+      <h1>TURON ARENA</h1>
+      <p class="sub">5v5 Ipak yo'li — O'zbek 3D MOBA o'yini.<br>Qurilmangizga mos versiyani tanlang:</p>
+    </div>
+
+    <section class="inapp-alert" id="inapp-box">
+      <strong>⚠️ Siz Instagram ichidagi brauzerdan kirdingiz!</strong>
+      Instagram brauzeri GitHub'dan fayl (<code>.apk</code> / <code>.zip</code>) yuklashni bloklaydi.
+      <br>• <b>Android:</b> Yuqori o'ngdagi <b>⋮</b> tugmasini bosib <b>«Open in Chrome / Brauzerda ochish»</b> ni tanlang.
+      <br>• <b>iPhone:</b> Pastki/yuqori burchakdagi <b>Safari</b> belgisini bosing.
+      <div class="inapp-actions">
+        <a class="btn-small" id="open-chrome-btn" href="intent://jaxongir2005.github.io/turon-arena/#Intent;scheme=https;package=com.android.chrome;end">🌐 Chrome'da ochish</a>
+        <button class="btn-small secondary" id="copy-link-btn" type="button">📋 Havolani nusxalash</button>
+      </div>
+      <div class="copied" id="copied-msg">✅ Havola nusxalandi! Endi Chrome yoki Safari'ga tashlab oching.</div>
+    </section>
+
+    <a class="btn primary" id="btn-apk" href="https://github.com/Jaxongir2005/turon-arena/releases/download/v0.14.1/TuronArena-0.14.1.apk">
+      <span class="btn-left">
+        <span class="ico">🤖</span>
+        <span>
+          <span class="title">Android uchun yuklab olish (APK)</span>
+          <span class="meta" id="meta-apk">TuronArena-0.14.1.apk · 77.4 MiB (81.1 MB)</span>
+        </span>
+      </span>
+      <span class="arrow">⬇</span>
+    </a>
+
+    <a class="btn" id="btn-html" href="https://github.com/Jaxongir2005/turon-arena/releases/download/v0.14.1/TuronArena.html" download="TuronArena.html">
+      <span class="btn-left">
+        <span class="ico">💻</span>
+        <span>
+          <span class="title">Kompyuter uchun (HTML)</span>
+          <span class="meta" id="meta-html">TuronArena.html · 77.3 MiB (81.1 MB)</span>
+        </span>
+      </span>
+      <span class="arrow">⬇</span>
+    </a>
+
+    <a class="btn" id="btn-ios" href="https://github.com/Jaxongir2005/turon-arena/releases/download/v0.14.1/TuronArena-iOS-PWA.zip">
+      <span class="btn-left">
+        <span class="ico">🍏</span>
+        <span>
+          <span class="title">iPhone / iOS to'plami (PWA ZIP)</span>
+          <span class="meta" id="meta-ios">TuronArena-iOS-PWA.zip · 38.4 MiB (40.3 MB)</span>
+        </span>
+      </span>
+      <span class="arrow">⬇</span>
+    </a>
+
+    <a class="btn tg" href="https://t.me/AnvarovJaxongir_2005" target="_blank" rel="noopener">
+      <span class="btn-left">
+        <span class="ico">✈️</span>
+        <span>
+          <span class="title">Telegram kanaldan yuklab olish</span>
+          <span class="meta">@AnvarovJaxongir_2005 · Instagram brauzeri muammosiz</span>
+        </span>
+      </span>
+      <span class="arrow">↗</span>
+    </a>
+
+    <div class="card">
+      <h2>Qanday o'rnatiladi?</h2>
+      <ul>
+        <li><b>Android:</b> Chrome'da yuklab olingan <code>.apk</code> faylni oching. Agar tizim so'rasa, <i>«Noma'lum manbalardan o'rnatish»</i> ga ruxsat bering.</li>
+        <li><b>Kompyuter:</b> Yuklangan <code>TuronArena.html</code> faylini Chrome yoki Edge brauzerida ochib o'ynang.</li>
+        <li><b>iPhone:</b> Arxivni ochib, lokal server yoki Safari PWA orqali ishga tushiring.</li>
+      </ul>
+    </div>
+
+    <div class="footer">
+      <a href="https://github.com/Jaxongir2005/turon-arena/releases" target="_blank" rel="noopener">GitHub Releases sahifasini ochish ↗</a>
+    </div>
+  </main>
+
+  <script>
+    (function () {
+      var ua = navigator.userAgent || "";
+      var isInApp = /Instagram|FBAN|FBAV|FB_IAB|musical_ly|BytedanceWebview/i.test(ua);
+      var isAndroid = /Android/i.test(ua);
+      var inappBox = document.getElementById("inapp-box");
+      var chromeBtn = document.getElementById("open-chrome-btn");
+      var copyBtn = document.getElementById("copy-link-btn");
+      var copiedMsg = document.getElementById("copied-msg");
+
+      if (isInApp) {
+        inappBox.classList.add("show");
+        if (!isAndroid) {
+          chromeBtn.style.display = "none";
+        }
+      }
+
+      copyBtn.addEventListener("click", function () {
+        var url = window.location.href;
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(url).then(function () {
+            copiedMsg.style.display = "block";
+          });
+        } else {
+          var tmp = document.createElement("input");
+          tmp.value = url;
+          document.body.appendChild(tmp);
+          tmp.select();
+          document.execCommand("copy");
+          document.body.removeChild(tmp);
+          copiedMsg.style.display = "block";
+        }
+      });
+
+      function fmtSizes(bytes) {
+        var mib = (bytes / (1024 * 1024)).toFixed(1);
+        var mb = (bytes / (1000 * 1000)).toFixed(1);
+        return mib + " MiB (" + mb + " MB)";
+      }
+
+      fetch("https://api.github.com/repos/Jaxongir2005/turon-arena/releases/latest")
+        .then(function (r) { return r.ok ? r.json() : null; })
+        .then(function (rel) {
+          if (!rel || !rel.assets) return;
+          if (rel.tag_name) {
+            document.getElementById("ver-badge").textContent = "Turon Arena " + rel.tag_name;
+          }
+          rel.assets.forEach(function (a) {
+            if (/\.apk$/i.test(a.name)) {
+              document.getElementById("btn-apk").href = a.browser_download_url;
+              document.getElementById("meta-apk").textContent = a.name + " · " + fmtSizes(a.size);
+            } else if (/\.html$/i.test(a.name)) {
+              document.getElementById("btn-html").href = a.browser_download_url;
+              document.getElementById("meta-html").textContent = a.name + " · " + fmtSizes(a.size);
+            } else if (/ios.*\.zip$/i.test(a.name)) {
+              document.getElementById("btn-ios").href = a.browser_download_url;
+              document.getElementById("meta-ios").textContent = a.name + " · " + fmtSizes(a.size);
+            }
+          });
+        })
+        .catch(function () {});
+    })();
+  </script>
+</body>
+</html>
